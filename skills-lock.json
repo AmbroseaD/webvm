@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "find-skills": {
+      "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
+      "computedHash": "086d3f24dca49df6242c5f2d432acebbea2bb20e0a3078df6f03edd02347698d",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "hook-writer": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "8bed89a2afd944a962b28c6bd2c3480c69c56936d90d5f2ed5e7c5427a1da058",
+      "skillPath": "skills/hook-writer/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "scripting-and-storyboarding": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "f55df8d155f893b5750198918c4d7cbd6e4556cfec47bc7a7f4a5273e4c68abb",
+      "skillPath": "skills/scripting-and-storyboarding/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "short-form-video": {
+      "commit": "51e1a78c4b9dd268fd2415e83a6db6d1892807e5",
+      "computedHash": "1aa2448b3679932f56bccddfa53ef1249047f0591df133b18db796d731fef575",
+      "skillPath": "skills/short-form-video/SKILL.md",
+      "source": "iart-ai/tiktok-video-skills",
+      "sourceType": "github"
+    },
+    "short-form-video-script": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "e9c86bee46801139b7271ccb382687db14a5e41de446f63dfe151fc8b9e4ddfd",
+      "skillPath": "skills/short-form-video-script/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "story-writer": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "73b0099062f0d0cf3d90ba5ae35aedd70d9ce48219f1240c072893f7700fcd79",
+      "skillPath": "skills/story-writer/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "storytelling-and-narrative": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "f06207b9ad8c60a9fed1309e39a333b0723c782b8c4c3ffb52252084363cc1b8",
+      "skillPath": "skills/storytelling-and-narrative/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "viral-hook-creator": {
+      "commit": "a45931cad934dc6243a68f905485467935a4ad9a",
+      "computedHash": "e83cb10af826b12bdf578452838ac90720f8fdff97635c7342fd5789098a7b4c",
+      "skillPath": "skills/viral-hook-creator/SKILL.md",
+      "source": "ognjengt/founder-skills",
+      "sourceType": "github"
+    },
+    "writing-style-and-tone": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "567a1ded3e3f900165e9b74320d499c1cdd97c36d8d61347aeee3f8c2e965ca3",
+      "skillPath": "skills/writing-style-and-tone/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

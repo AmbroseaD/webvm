@@ -1,0 +1,866 @@
+{
+ "duration": 60.0,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Two strangers talked for five minutes. Both walked away thinking the same wrong thing.",
+   "rate": "+8%",
+   "start": 0.25,
+   "end": 4.678,
+   "words": [
+    {
+     "w": "Two",
+     "start": 0.25,
+     "end": 0.408
+    },
+    {
+     "w": "strangers",
+     "start": 0.408,
+     "end": 0.906
+    },
+    {
+     "w": "talked",
+     "start": 0.918,
+     "end": 1.207
+    },
+    {
+     "w": "for",
+     "start": 1.207,
+     "end": 1.323
+    },
+    {
+     "w": "five",
+     "start": 1.334,
+     "end": 1.647
+    },
+    {
+     "w": "minutes",
+     "start": 1.658,
+     "end": 2.11
+    },
+    {
+     "w": "Both",
+     "start": 2.492,
+     "end": 2.654
+    },
+    {
+     "w": "walked",
+     "start": 2.654,
+     "end": 2.908
+    },
+    {
+     "w": "away",
+     "start": 2.92,
+     "end": 3.279
+    },
+    {
+     "w": "thinking",
+     "start": 3.29,
+     "end": 3.661
+    },
+    {
+     "w": "the",
+     "start": 3.661,
+     "end": 3.718
+    },
+    {
+     "w": "same",
+     "start": 3.718,
+     "end": 4.031
+    },
+    {
+     "w": "wrong",
+     "start": 4.031,
+     "end": 4.332
+    },
+    {
+     "w": "thing",
+     "start": 4.343,
+     "end": 4.702
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Researchers asked two questions. How much did you like them? And how much do you think they liked you?",
+   "rate": "-8%",
+   "start": 5.5,
+   "end": 11.477,
+   "words": [
+    {
+     "w": "Researchers",
+     "start": 5.5,
+     "end": 6.174
+    },
+    {
+     "w": "asked",
+     "start": 6.31,
+     "end": 6.717
+    },
+    {
+     "w": "two",
+     "start": 6.731,
+     "end": 7.139
+    },
+    {
+     "w": "questions",
+     "start": 7.139,
+     "end": 7.967
+    },
+    {
+     "w": "How",
+     "start": 8.416,
+     "end": 8.497
+    },
+    {
+     "w": "much",
+     "start": 8.511,
+     "end": 8.674
+    },
+    {
+     "w": "did",
+     "start": 8.674,
+     "end": 8.81
+    },
+    {
+     "w": "you",
+     "start": 8.823,
+     "end": 8.932
+    },
+    {
+     "w": "like",
+     "start": 8.932,
+     "end": 9.204
+    },
+    {
+     "w": "them",
+     "start": 9.218,
+     "end": 9.435
+    },
+    {
+     "w": "And",
+     "start": 9.883,
+     "end": 9.938
+    },
+    {
+     "w": "how",
+     "start": 9.938,
+     "end": 10.046
+    },
+    {
+     "w": "much",
+     "start": 10.046,
+     "end": 10.209
+    },
+    {
+     "w": "do",
+     "start": 10.209,
+     "end": 10.277
+    },
+    {
+     "w": "you",
+     "start": 10.277,
+     "end": 10.427
+    },
+    {
+     "w": "think",
+     "start": 10.44,
+     "end": 10.685
+    },
+    {
+     "w": "they",
+     "start": 10.685,
+     "end": 10.78
+    },
+    {
+     "w": "liked",
+     "start": 10.78,
+     "end": 11.133
+    },
+    {
+     "w": "you",
+     "start": 11.147,
+     "end": 11.419
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "On a one-to-seven scale, people rated the other person five point eight. They guessed they were rated five point two.",
+   "rate": "+0%",
+   "start": 12.8,
+   "end": 19.091,
+   "words": [
+    {
+     "w": "On",
+     "start": 12.8,
+     "end": 12.863
+    },
+    {
+     "w": "a",
+     "start": 12.863,
+     "end": 12.938
+    },
+    {
+     "w": "one-to-seven",
+     "start": 12.938,
+     "end": 13.688
+    },
+    {
+     "w": "scale",
+     "start": 13.688,
+     "end": 14.15
+    },
+    {
+     "w": "people",
+     "start": 14.4,
+     "end": 14.763
+    },
+    {
+     "w": "rated",
+     "start": 14.775,
+     "end": 15.025
+    },
+    {
+     "w": "the",
+     "start": 15.025,
+     "end": 15.125
+    },
+    {
+     "w": "other",
+     "start": 15.138,
+     "end": 15.4
+    },
+    {
+     "w": "person",
+     "start": 15.4,
+     "end": 15.838
+    },
+    {
+     "w": "five",
+     "start": 15.9,
+     "end": 16.25
+    },
+    {
+     "w": "point",
+     "start": 16.25,
+     "end": 16.55
+    },
+    {
+     "w": "eight",
+     "start": 16.55,
+     "end": 16.863
+    },
+    {
+     "w": "They",
+     "start": 17.275,
+     "end": 17.338
+    },
+    {
+     "w": "guessed",
+     "start": 17.338,
+     "end": 17.538
+    },
+    {
+     "w": "they",
+     "start": 17.538,
+     "end": 17.625
+    },
+    {
+     "w": "were",
+     "start": 17.638,
+     "end": 17.763
+    },
+    {
+     "w": "rated",
+     "start": 17.763,
+     "end": 18.0
+    },
+    {
+     "w": "five",
+     "start": 18.013,
+     "end": 18.388
+    },
+    {
+     "w": "point",
+     "start": 18.388,
+     "end": 18.675
+    },
+    {
+     "w": "two",
+     "start": 18.688,
+     "end": 19.025
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "Both thought: I liked them more than they liked me. Both cannot be true.",
+   "rate": "-8%",
+   "start": 20.4,
+   "end": 24.524,
+   "words": [
+    {
+     "w": "Both",
+     "start": 20.4,
+     "end": 20.588
+    },
+    {
+     "w": "thought",
+     "start": 20.601,
+     "end": 21.009
+    },
+    {
+     "w": "I",
+     "start": 21.498,
+     "end": 21.539
+    },
+    {
+     "w": "liked",
+     "start": 21.539,
+     "end": 21.838
+    },
+    {
+     "w": "them",
+     "start": 21.838,
+     "end": 21.946
+    },
+    {
+     "w": "more",
+     "start": 21.96,
+     "end": 22.205
+    },
+    {
+     "w": "than",
+     "start": 22.205,
+     "end": 22.3
+    },
+    {
+     "w": "they",
+     "start": 22.3,
+     "end": 22.395
+    },
+    {
+     "w": "liked",
+     "start": 22.395,
+     "end": 22.734
+    },
+    {
+     "w": "me",
+     "start": 22.734,
+     "end": 22.979
+    },
+    {
+     "w": "Both",
+     "start": 23.427,
+     "end": 23.577
+    },
+    {
+     "w": "cannot",
+     "start": 23.577,
+     "end": 23.917
+    },
+    {
+     "w": "be",
+     "start": 23.917,
+     "end": 24.012
+    },
+    {
+     "w": "true",
+     "start": 24.025,
+     "end": 24.446
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "Two coders watched the videos. They could see how much the strangers liked each other. The signals were there. The strangers missed them.",
+   "rate": "+0%",
+   "start": 25.8,
+   "end": 33.356,
+   "words": [
+    {
+     "w": "Two",
+     "start": 25.8,
+     "end": 25.956
+    },
+    {
+     "w": "coders",
+     "start": 25.956,
+     "end": 26.343
+    },
+    {
+     "w": "watched",
+     "start": 26.356,
+     "end": 26.668
+    },
+    {
+     "w": "the",
+     "start": 26.668,
+     "end": 26.731
+    },
+    {
+     "w": "videos",
+     "start": 26.743,
+     "end": 27.418
+    },
+    {
+     "w": "They",
+     "start": 27.831,
+     "end": 27.893
+    },
+    {
+     "w": "could",
+     "start": 27.893,
+     "end": 27.993
+    },
+    {
+     "w": "see",
+     "start": 27.993,
+     "end": 28.256
+    },
+    {
+     "w": "how",
+     "start": 28.256,
+     "end": 28.431
+    },
+    {
+     "w": "much",
+     "start": 28.443,
+     "end": 28.681
+    },
+    {
+     "w": "the",
+     "start": 28.693,
+     "end": 28.793
+    },
+    {
+     "w": "strangers",
+     "start": 28.793,
+     "end": 29.531
+    },
+    {
+     "w": "liked",
+     "start": 29.543,
+     "end": 29.818
+    },
+    {
+     "w": "each",
+     "start": 29.818,
+     "end": 29.981
+    },
+    {
+     "w": "other",
+     "start": 29.981,
+     "end": 30.318
+    },
+    {
+     "w": "The",
+     "start": 30.718,
+     "end": 30.768
+    },
+    {
+     "w": "signals",
+     "start": 30.768,
+     "end": 31.181
+    },
+    {
+     "w": "were",
+     "start": 31.193,
+     "end": 31.306
+    },
+    {
+     "w": "there",
+     "start": 31.318,
+     "end": 31.693
+    },
+    {
+     "w": "The",
+     "start": 32.093,
+     "end": 32.143
+    },
+    {
+     "w": "strangers",
+     "start": 32.143,
+     "end": 32.706
+    },
+    {
+     "w": "missed",
+     "start": 32.718,
+     "end": 33.093
+    },
+    {
+     "w": "them",
+     "start": 33.093,
+     "end": 33.293
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "text": "They were too busy watching themselves. Their own thoughts were harsher than the truth.",
+   "rate": "+0%",
+   "start": 34.6,
+   "end": 39.074,
+   "words": [
+    {
+     "w": "They",
+     "start": 34.6,
+     "end": 34.642
+    },
+    {
+     "w": "were",
+     "start": 34.655,
+     "end": 34.73
+    },
+    {
+     "w": "too",
+     "start": 34.73,
+     "end": 35.03
+    },
+    {
+     "w": "busy",
+     "start": 35.042,
+     "end": 35.355
+    },
+    {
+     "w": "watching",
+     "start": 35.355,
+     "end": 35.792
+    },
+    {
+     "w": "themselves",
+     "start": 35.792,
+     "end": 36.517
+    },
+    {
+     "w": "Their",
+     "start": 36.93,
+     "end": 37.08
+    },
+    {
+     "w": "own",
+     "start": 37.08,
+     "end": 37.292
+    },
+    {
+     "w": "thoughts",
+     "start": 37.292,
+     "end": 37.73
+    },
+    {
+     "w": "were",
+     "start": 37.73,
+     "end": 37.842
+    },
+    {
+     "w": "harsher",
+     "start": 37.842,
+     "end": 38.355
+    },
+    {
+     "w": "than",
+     "start": 38.355,
+     "end": 38.455
+    },
+    {
+     "w": "the",
+     "start": 38.455,
+     "end": 38.517
+    },
+    {
+     "w": "truth",
+     "start": 38.517,
+     "end": 39.042
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "text": "It lasts, too. Roommates still underestimated how much they were liked in February. By May, the gap was gone.",
+   "rate": "+10%",
+   "start": 39.9,
+   "end": 46.353,
+   "words": [
+    {
+     "w": "It",
+     "start": 39.9,
+     "end": 39.964
+    },
+    {
+     "w": "lasts",
+     "start": 39.976,
+     "end": 40.294
+    },
+    {
+     "w": "too",
+     "start": 40.305,
+     "end": 40.555
+    },
+    {
+     "w": "Roommates",
+     "start": 40.907,
+     "end": 41.532
+    },
+    {
+     "w": "still",
+     "start": 41.726,
+     "end": 42.101
+    },
+    {
+     "w": "underestimated",
+     "start": 42.169,
+     "end": 42.885
+    },
+    {
+     "w": "how",
+     "start": 42.896,
+     "end": 43.112
+    },
+    {
+     "w": "much",
+     "start": 43.112,
+     "end": 43.385
+    },
+    {
+     "w": "they",
+     "start": 43.385,
+     "end": 43.476
+    },
+    {
+     "w": "were",
+     "start": 43.487,
+     "end": 43.589
+    },
+    {
+     "w": "liked",
+     "start": 43.589,
+     "end": 43.942
+    },
+    {
+     "w": "in",
+     "start": 43.942,
+     "end": 44.01
+    },
+    {
+     "w": "February",
+     "start": 44.01,
+     "end": 44.646
+    },
+    {
+     "w": "By",
+     "start": 45.021,
+     "end": 45.123
+    },
+    {
+     "w": "May",
+     "start": 45.123,
+     "end": 45.396
+    },
+    {
+     "w": "the",
+     "start": 45.578,
+     "end": 45.646
+    },
+    {
+     "w": "gap",
+     "start": 45.646,
+     "end": 45.885
+    },
+    {
+     "w": "was",
+     "start": 45.896,
+     "end": 46.01
+    },
+    {
+     "w": "gone",
+     "start": 46.01,
+     "end": 46.294
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "text": "In 2025, a researcher combined twelve studies. One thousand eight hundred and thirty-five people. Same gap.",
+   "rate": "+38%",
+   "start": 47.2,
+   "end": 52.825,
+   "words": [
+    {
+     "w": "In 2025",
+     "start": 47.2,
+     "end": 47.892
+    },
+    {
+     "w": "a",
+     "start": 48.2,
+     "end": 48.227
+    },
+    {
+     "w": "researcher",
+     "start": 48.227,
+     "end": 48.608
+    },
+    {
+     "w": "combined",
+     "start": 48.617,
+     "end": 49.106
+    },
+    {
+     "w": "twelve",
+     "start": 49.16,
+     "end": 49.405
+    },
+    {
+     "w": "studies",
+     "start": 49.414,
+     "end": 49.858
+    },
+    {
+     "w": "One",
+     "start": 50.166,
+     "end": 50.32
+    },
+    {
+     "w": "thousand",
+     "start": 50.32,
+     "end": 50.709
+    },
+    {
+     "w": "eight",
+     "start": 50.845,
+     "end": 50.936
+    },
+    {
+     "w": "hundred",
+     "start": 50.945,
+     "end": 51.108
+    },
+    {
+     "w": "and",
+     "start": 51.108,
+     "end": 51.171
+    },
+    {
+     "w": "thirty-five",
+     "start": 51.171,
+     "end": 51.715
+    },
+    {
+     "w": "people",
+     "start": 51.715,
+     "end": 52.032
+    },
+    {
+     "w": "Same",
+     "start": 52.331,
+     "end": 52.512
+    },
+    {
+     "w": "gap",
+     "start": 52.512,
+     "end": 52.765
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "text": "So when you leave a conversation sure it went badly, remember: they liked you more than you know.",
+   "rate": "+19%",
+   "start": 53.3,
+   "end": 57.679,
+   "words": [
+    {
+     "w": "So",
+     "start": 53.3,
+     "end": 53.391
+    },
+    {
+     "w": "when",
+     "start": 53.391,
+     "end": 53.464
+    },
+    {
+     "w": "you",
+     "start": 53.464,
+     "end": 53.538
+    },
+    {
+     "w": "leave",
+     "start": 53.538,
+     "end": 53.664
+    },
+    {
+     "w": "a",
+     "start": 53.664,
+     "end": 53.716
+    },
+    {
+     "w": "conversation",
+     "start": 53.716,
+     "end": 54.357
+    },
+    {
+     "w": "sure",
+     "start": 54.368,
+     "end": 54.578
+    },
+    {
+     "w": "it",
+     "start": 54.578,
+     "end": 54.63
+    },
+    {
+     "w": "went",
+     "start": 54.63,
+     "end": 54.809
+    },
+    {
+     "w": "badly",
+     "start": 54.809,
+     "end": 55.239
+    },
+    {
+     "w": "remember",
+     "start": 55.639,
+     "end": 55.996
+    },
+    {
+     "w": "they",
+     "start": 56.437,
+     "end": 56.511
+    },
+    {
+     "w": "liked",
+     "start": 56.511,
+     "end": 56.731
+    },
+    {
+     "w": "you",
+     "start": 56.731,
+     "end": 56.815
+    },
+    {
+     "w": "more",
+     "start": 56.815,
+     "end": 57.099
+    },
+    {
+     "w": "than",
+     "start": 57.099,
+     "end": 57.193
+    },
+    {
+     "w": "you",
+     "start": 57.204,
+     "end": 57.298
+    },
+    {
+     "w": "know",
+     "start": 57.309,
+     "end": 57.645
+    }
+   ]
+  }
+ ]
+}

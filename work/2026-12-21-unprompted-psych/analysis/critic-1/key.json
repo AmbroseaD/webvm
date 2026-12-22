@@ -1,0 +1,38 @@
+[
+ {
+  "pair": 1,
+  "ours": "A",
+  "ours_frame": "f2.5.jpg",
+  "orig_frame": "q9gYqudW9lU_hq2.jpg"
+ },
+ {
+  "pair": 2,
+  "ours": "B",
+  "ours_frame": "f22.5.jpg",
+  "orig_frame": "CyMXRF5R3tY_hq3.jpg"
+ },
+ {
+  "pair": 3,
+  "ours": "B",
+  "ours_frame": "f33.5.jpg",
+  "orig_frame": "JbEXNUHT1FM_hq2.jpg"
+ },
+ {
+  "pair": 4,
+  "ours": "A",
+  "ours_frame": "f37.5.jpg",
+  "orig_frame": "q9gYqudW9lU_hq1.jpg"
+ },
+ {
+  "pair": 5,
+  "ours": "A",
+  "ours_frame": "f46.jpg",
+  "orig_frame": "3ilmx-f9V8Q_hq1.jpg"
+ },
+ {
+  "pair": 6,
+  "ours": "A",
+  "ours_frame": "f52.5.jpg",
+  "orig_frame": "3ilmx-f9V8Q_hq3.jpg"
+ }
+]
